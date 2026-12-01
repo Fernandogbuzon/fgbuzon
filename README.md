@@ -20,6 +20,7 @@ La previsualización se sirve en http://127.0.0.1:4173. La variable PORT cambia 
 - `scripts/preview.mjs`: servidor local sin dependencias.
 - `scripts/check-site.mjs`: comprobaciones de navegación, temas, fallbacks, rutas y tamaños con Playwright.
 - [Contenido](docs/landing-copy.md), [dirección visual](docs/direccion-visual.md) y [requisitos para publicar](docs/publicacion.md).
+- [Material de captación](marketing/README.md) con el carrusel de Instagram y el dossier para presentar el proyecto a otros clubes.
 
 ## Verificación de navegador
 
@@ -37,7 +38,7 @@ La web está publicada en [fgbuzon.com](https://fgbuzon.com), alojada en ChatGPT
 
 **Las páginas legales todavía no están completas.** Faltan identificación completa, NIF, domicilio y verificaciones de proveedores, conservación y transferencias. Los avisos de revisión señalan estas carencias, pero no las subsanan. Ver [publicacion.md](docs/publicacion.md).
 
-El código propio no incorpora formularios, analítica, píxeles ni contenidos externos incrustados. Los enlaces de contacto abren el canal elegido. El JavaScript propio solo guarda `fgbuzon-theme`, después de una selección manual. Se ha observado además la cookie técnica `__cf_bm` de Cloudflare en el alojamiento público; está documentada en cookies. Los registros y condiciones de los proveedores requieren su propia verificación.
+El código propio no incorpora formularios, analítica, píxeles ni contenidos externos incrustados. Los enlaces de contacto abren el canal elegido. El JavaScript propio solo guarda `fgbuzon-theme` después de una selección manual. El aviso de cookies recoge `__cf_bm` y `cf_clearance`, ambas observadas en el dominio público. Los registros y condiciones de los proveedores requieren su propia verificación.
 
 Las capturas muestran la web pública de [ADESA80](https://adesa80.com/), tomadas el 12 de septiembre de 2026 y usadas con autorización confirmada. Las capacidades de gestión interna proceden del brief de Fernando; no se simulan capturas de su panel privado.
 

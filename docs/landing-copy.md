@@ -1,6 +1,6 @@
 # FG Buzón · Contenido implementado
 
-Revisión del 13 de septiembre de 2026. El HTML es la fuente de verdad. Webs y herramientas de gestión con el mismo peso, siete secciones sin antetítulos, contacto directo y cinco preguntas. No se publican tarifas, plazos fijos ni servicios de mantenimiento no acordados.
+Revisión del 1 de diciembre de 2026. El HTML es la fuente de verdad. Webs y herramientas de gestión con el mismo peso, siete secciones sin antetítulos, contacto directo y cinco preguntas. No se publican tarifas, plazos fijos ni servicios de mantenimiento no acordados.
 
 ## Tu negocio, bien presentado. Tu trabajo, mejor organizado.
 
@@ -12,25 +12,33 @@ Cuéntame qué haces y qué te gustaría mejorar.
 
 Ver mi trabajo para ADESA80
 
-## Una web y la gestión de un club.
+## La web y la gestión de ADESA80.
 
-He desarrollado la web pública de ADESA80 para consultar equipos, resultados y noticias. También he creado su plataforma de gestión, con pagos online y accesos según la responsabilidad de cada persona.
+Para este club de baloncesto de Sanlúcar he desarrollado dos herramientas. En la web pública, las familias pueden seguir a su equipo e inscribirse. En la plataforma de gestión, el club organiza los cobros y los permisos de acceso.
 
 Ver la web de ADESA80
 
 ADESA80 · Web pública del club
 
-### Información para la afición
+### Seguir a un equipo
 
-Equipos, resultados y noticias en la web pública.
+Las familias pueden consultar los partidos y los resultados de su equipo.
 
-### Pagos en la plataforma
+[Ver los resultados de ADESA80](https://adesa80.com/resultados)
 
-Cobros online integrados en la gestión del club.
+### Inscribirse en el club
+
+La web reúne las inscripciones disponibles, las categorías y sus cuotas.
+
+[Ver las inscripciones de ADESA80](https://adesa80.com/inscripciones)
 
 ### Cada persona, su acceso
 
-Funciones y datos según su responsabilidad.
+El club gestiona pagos online y decide qué funciones y datos puede consultar cada persona.
+
+Quiero algo así para mi club (WhatsApp)
+
+Descargar el caso de ADESA80 (PDF)
 
 ## Hablas conmigo. Lo construyo yo.
 
