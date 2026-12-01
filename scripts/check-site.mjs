@@ -144,16 +144,21 @@ try {
   const links = await page
     .locator("a")
     .evaluateAll((nodes) => nodes.map((n) => n.href));
-  const whatsapp = links.filter((l) => l.startsWith("https://wa.me/"));
+  const genericWhatsapp = await page
+    .getByRole("link", { name: "Hablar por WhatsApp", exact: true })
+    .evaluateAll((nodes) => nodes.map((node) => node.href));
   check(
-    "WhatsApp y mensaje correctos",
-    whatsapp.length === 2 &&
-      whatsapp.every(
-        (l) =>
-          new URL(l).pathname === "/34674036944" &&
-          new URL(l).searchParams.get("text") ===
-            "Hola, Fernando. Quiero comentarte una web o una herramienta que necesito",
-      ),
+    "Los dos contactos generales conservan su mensaje de WhatsApp",
+    genericWhatsapp.length === 2 &&
+      genericWhatsapp.every((href) => {
+        const url = new URL(href);
+        return (
+          url.origin === "https://wa.me" &&
+          url.pathname === "/34674036944" &&
+          url.searchParams.get("text") ===
+            "Hola, Fernando. Quiero comentarte una web o una herramienta que necesito"
+        );
+      }),
   );
   check(
     "Canales de contacto correctos",
@@ -281,6 +286,43 @@ try {
       await p.getByRole("radio", { name: "Claro", exact: true }).check();
       await theme(p, "light");
     } else {
+      const clubCase = p.locator("#adesa80");
+      const dossier = clubCase.getByRole("link", {
+        name: "Descargar el caso de ADESA80 (PDF)",
+      });
+      const downloadEvent = p.waitForEvent("download");
+      await dossier.click();
+      const download = await downloadEvent;
+      check(
+        "El dossier se descarga sin JS",
+        download.suggestedFilename() === "caso-adesa80.pdf" &&
+          (await download.failure()) === null,
+      );
+      const bytes = await readFile(await download.path());
+      check("El dossier descargado es un PDF", bytes.subarray(0, 5).toString() === "%PDF-");
+      for (const [label, url] of [
+        ["Ver los resultados de ADESA80", "https://adesa80.com/resultados"],
+        ["Ver las inscripciones de ADESA80", "https://adesa80.com/inscripciones"],
+      ]) {
+        const example = clubCase.getByRole("link", { name: label, exact: true });
+        check(
+          label + " sin JS",
+          (await example.isVisible()) && (await example.getAttribute("href")) === url,
+        );
+      }
+      const clubContact = clubCase.getByRole("link", {
+        name: "Quiero algo así para mi club (WhatsApp)",
+        exact: true,
+      });
+      const contactURL = new URL(await clubContact.getAttribute("href"));
+      check(
+        "El contacto de clubes abre WhatsApp con el mensaje de ADESA80 sin JS",
+        (await clubContact.isVisible()) &&
+          contactURL.origin === "https://wa.me" &&
+          contactURL.pathname === "/34674036944" &&
+          contactURL.searchParams.get("text") ===
+            "Hola, Fernando. He visto tu trabajo para ADESA80 y quiero hablarte de mi club.",
+      );
       check(
         "Selector oculto sin JS",
         await p.locator(".appearance-menu").isHidden(),

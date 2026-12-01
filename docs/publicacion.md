@@ -1,6 +1,6 @@
 # FG Buzón · Estado de publicación y tareas pendientes
 
-Revisión del 13 de septiembre de 2026.
+Actualizado el 1 de diciembre de 2026.
 
 La web **ya es pública en https://fgbuzon.com**, con HTTPS y alojamiento ChatGPT Sites. El dominio también utiliza Cloudflare. La documentación anterior que la describía como una revisión privada estaba desactualizada. Mantener la audiencia actual del sitio en los siguientes despliegues.
 
@@ -22,7 +22,7 @@ Estas preguntas se han trasladado a Fernando. No se necesita acceso a contraseñ
 - Capturas originales de escritorio y móvil juntas, dentro de un enlace a ADESA80, con variantes WebP adaptativas.
 - Imagen social propia de 1200 × 630 y metadatos Open Graph/Twitter en la portada y las tres páginas legales.
 - Referencias a una supuesta web privada sustituidas por el estado público real.
-- Cookie técnica `__cf_bm` observada en el dominio añadida a la política; preferencia local `fgbuzon-theme` documentada. No se han añadido analítica, píxeles ni servicios incrustados.
+- El 1 de diciembre de 2026 se comprobaron en un navegador limpio las cookies de Cloudflare `__cf_bm` y `cf_clearance` en el dominio público. El aviso recoge sus funciones y la caducidad observada. También explica la preferencia local `fgbuzon-theme`.
 - `robots.txt` permite rastrear para que los buscadores puedan leer el `noindex` del HTML. **Noindex no restringe el acceso público ni garantiza que una URL desaparezca inmediatamente.**
 
 ## Indexación pendiente

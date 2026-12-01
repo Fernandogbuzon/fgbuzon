@@ -1,0 +1,125 @@
+/* @theme fgbuzon */
+@import 'default';
+
+@font-face {
+  font-family: Geist;
+  src: url('../../dist/assets/geist-latin.woff2') format('woff2');
+  font-weight: 100 900;
+}
+
+section {
+  --tinta: #102019;
+  --verde: #16794f;
+  --menta: #99ecb3;
+  box-sizing: border-box;
+  display: block;
+  place-content: start;
+  width: 1080px;
+  height: 1350px;
+  padding: 66px 72px;
+  background: #f6f5f0;
+  color: var(--tinta);
+  font: 430 44px/1.26 Geist, Arial, sans-serif;
+  letter-spacing: -0.035em;
+}
+section * { box-sizing: border-box; }
+section h1, section p, section footer, section a { color: inherit; }
+section h1 {
+  margin: 0;
+  font-size: 122px;
+  font-weight: 640;
+  line-height: 0.96;
+  letter-spacing: -0.075em;
+}
+section p { margin: 0; }
+section .cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 97px;
+  padding-bottom: 25px;
+  border-bottom: 2px solid currentColor;
+  font-size: 32px;
+}
+.cabecera b { font-size: 40px; font-weight: 700; letter-spacing: -0.075em; }
+.cabecera span { font-weight: 550; letter-spacing: -0.035em; }
+section footer {
+  position: absolute;
+  left: 72px;
+  bottom: 60px;
+  right: 72px;
+  padding: 0;
+  letter-spacing: -0.025em;
+  font-size: 31px;
+}
+section a { text-decoration: underline; text-underline-offset: 0.18em; }
+section.portada { background: #133a2b; color: #f4f8e9; }
+section.portada h1 { margin-top: 36px; font-size: 142px; }
+section.portada .entradilla { max-width: 880px; margin-top: 52px; font-size: 48px; }
+section.portada footer { font-size: 32px; }
+.pista {
+  position: absolute;
+  left: 72px;
+  right: 72px;
+  bottom: 145px;
+  height: 411px;
+  overflow: hidden;
+  color: #85c89d;
+  border-bottom: 5px solid currentColor;
+}
+.pista .triple, .pista .zona, .pista .tiro, .pista .aro {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid currentColor;
+}
+.pista .triple { bottom: -369px; width: 810px; height: 760px; border-radius: 50%; }
+.pista .zona { bottom: -8px; width: 270px; height: 250px; }
+.pista .tiro { bottom: 151px; width: 192px; height: 192px; border-radius: 50%; }
+.pista .aro { bottom: 28px; width: 56px; height: 56px; border-radius: 50%; background: var(--menta); }
+section.marcador .cabecera { margin-bottom: 70px; }
+.muestra {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 46px 0 42px;
+  height: 557px;
+  background: #d7e7dc;
+  overflow: hidden;
+}
+.muestra img { display: block; width: 620px; height: auto; border: 2px solid #aebfb2; }
+.explicacion { max-width: 920px; font-size: 45px; line-height: 1.24; }
+section.inscripcion { background: #dcebe1; }
+section.inscripcion .cabecera { margin-bottom: 82px; }
+section.inscripcion h1 { font-size: 128px; }
+.menu { position: relative; margin: 24px auto 41px; width: 860px; padding-top: 72px; }
+.menu img { display: block; width: 100%; }
+.menu .marca {
+  position: absolute;
+  top: 8px;
+  bottom: auto;
+  left: 50%;
+  width: 4px;
+  height: 50px;
+  background: var(--verde);
+}
+.menu .marca::after {
+  position: absolute;
+  content: '';
+  width: 16px;
+  height: 16px;
+  border-bottom: 4px solid var(--verde);
+  border-right: 4px solid var(--verde);
+  left: -8px;
+  bottom: 0;
+  transform: rotate(45deg);
+}
+section.inscripcion strong { font-weight: 670; }
+section.cierre { background: var(--tinta); color: #f6f5f0; }
+section.cierre .cabecera { margin-bottom: 100px; }
+section.cierre h1 { font-size: 126px; }
+section.cierre em { color: var(--menta); font-style: normal; }
+section.cierre .entradilla { max-width: 910px; margin-top: 52px; font-size: 47px; }
+.llamada { margin-top: 68px; padding-top: 30px; border-top: 2px solid #708477; }
+.llamada span { display: block; margin-bottom: 6px; font-size: 37px; }
+.llamada a { font-size: 74px; line-height: 1.14; letter-spacing: -0.075em; font-weight: 630; color: var(--menta); text-decoration: none; }
